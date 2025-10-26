@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-primary: "Plus Jakarta Sans", sans-serif;
+  --color-primary: #363C43;
+  --color-secondary-600: #171717;
+  --color-secondary-500: #28292F;
+  --color-secondary-300: #969696;
+  --color-secondary-200: #A3ADB2;
+  --color-secondary-100: #6F787C;
+
+  --color-accent: #FFFFFF;
+  --color-bgclr: linear-gradient(180deg, rgba(55, 62, 68, 1) -40%, rgba(25, 27, 31, 1) 70%);
+}
+
+@layer components{
+    body {
+        background: var(--color-bgclr);
+        background-size: cover;
+        background-repeat: no-repeat;
+        height: 100vh;
+        font-family: var(--font-primary);
+        line-height: 1.6
+    }
+
+    p{
+      margin-top: 0;
+      margin-bottom: 1rem;
+    }
+
+    .tab-btn {
+      @apply px-12 py-2.5 m-1.5 text-lg font-medium  transition-all duration-300 ;
+    }
+
+    .tab-btn-fill{
+      @apply  absolute inset-0 h-full w-0 bg-secondary-500/30 transition-[width,transform] duration-300 ease-in-out group-hover:w-full group-hover:translate-x-0 group-hover:origin-left origin-right;
+    }
+
+    .btn-clicked{
+      @apply bg-secondary-500 text-accent;
+    }
+
+    .divider{
+        background: 
+        linear-gradient(180deg, #282828 0%, #F8F8F830 100%),
+        #FFFFFF10;
+    }
+
+    .btn-bg{
+      background: 
+        linear-gradient(180deg, #303439 0%, #161718 100%);
+    }
+    .btn-bg:hover:not(:disabled){
+      background: 
+        linear-gradient(180deg, #1C1E21 0%, #161718 100%);
+    }
+    .content::-webkit-scrollbar {
+      width: 8px;
+      
+    }
+
+    add-btn--bg{
+       background: 
+        linear-gradient(180deg, #40464D 0%, #41474E 100%);
+    }
+
+    .content::-webkit-scrollbar-track {
+      background: none; 
+    }
+
+    .content::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #888989 0%, #4A4E54 100%); /* blue gradient */
+      border-radius: 9999px;
+    }
+    
+}
