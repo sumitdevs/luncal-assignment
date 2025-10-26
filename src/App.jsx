@@ -137,9 +137,9 @@ function App() {
             <div id="widget2" className='bg-primary max-w-3xl shadow-[5.67px_5.67px_3.78px_0_#00000040] relative px-15 py-6 rounded-2xl'>
               <div id="tab" className='flex items-center justify-between'>
                 <div>
-                  <span className='px-10 py-4 shadow-[inset_0_4px_10px_2px_#00000020] bg-secondary-600 text-accent text-xl font-medium rounded-[20px]'>Gallery</span>
+                  <span className='px-10 font-secondary py-4 shadow-[inset_0_4px_10px_2px_#00000020] bg-secondary-600 text-accent text-xl font-medium rounded-[20px]'>Gallery</span>
                 </div>
-                <div className='flex items-center justify-center gap-x-10 '>
+                <div className='flex font-secondary items-center justify-center gap-x-10 '>
                   <label className='flex items-center transition-all ease-in-out duration-300  shadow-[0px_-1px_10px_4px_#5D6268,4px_5px_12px_5px_#101205] justify-center text-[#ffffff90] hover:text-[#ffffff] bg-[#40464C] gap-x-1 px-6 py-3 font-medium rounded-full cursor-pointer'>
                     <Plus className='w-4 h-4'/>
                     ADD IMAGE
